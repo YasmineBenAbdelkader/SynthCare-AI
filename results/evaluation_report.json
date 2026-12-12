@@ -1,0 +1,249 @@
+{
+    "dataset_information": {
+        "original_records": 1000,
+        "synthetic_records": 1000,
+        "features": [
+            "age",
+            "bmi",
+            "glucose",
+            "blood_pressure",
+            "cholesterol",
+            "gender",
+            "diagnosis"
+        ]
+    },
+    "numerical_statistics": {
+        "age": {
+            "original_mean": 51.207,
+            "synthetic_mean": 51.192,
+            "mean_absolute_error": 0.015000000000000568,
+            "original_std": 19.3229792870698,
+            "synthetic_std": 8.987764789752562,
+            "std_difference": 10.335214497317237
+        },
+        "bmi": {
+            "original_mean": 26.6423,
+            "synthetic_mean": 26.638099999999998,
+            "mean_absolute_error": 0.00420000000000087,
+            "original_std": 4.99751096305209,
+            "synthetic_std": 2.6155954828164334,
+            "std_difference": 2.3819154802356564
+        },
+        "glucose": {
+            "original_mean": 106.2445,
+            "synthetic_mean": 113.8295,
+            "mean_absolute_error": 7.584999999999994,
+            "original_std": 23.953104620716097,
+            "synthetic_std": 22.149058231232555,
+            "std_difference": 1.804046389483542
+        },
+        "blood_pressure": {
+            "original_mean": 120.2558,
+            "synthetic_mean": 122.312,
+            "mean_absolute_error": 2.056200000000004,
+            "original_std": 14.76308284116075,
+            "synthetic_std": 9.92931252641628,
+            "std_difference": 4.83377031474447
+        },
+        "cholesterol": {
+            "original_mean": 189.2571,
+            "synthetic_mean": 189.6389,
+            "mean_absolute_error": 0.38179999999999836,
+            "original_std": 34.565026698393574,
+            "synthetic_std": 19.27275942998423,
+            "std_difference": 15.292267268409343
+        }
+    },
+    "distribution_similarity": {
+        "age": {
+            "wasserstein_distance": 9.151
+        },
+        "bmi": {
+            "wasserstein_distance": 1.8556
+        },
+        "glucose": {
+            "wasserstein_distance": 7.676199999999998
+        },
+        "blood_pressure": {
+            "wasserstein_distance": 3.7366
+        },
+        "cholesterol": {
+            "wasserstein_distance": 12.1478
+        }
+    },
+    "categorical_fidelity": {
+        "gender": {
+            "original_proportions": {
+                "Male": 0.507,
+                "Female": 0.493
+            },
+            "synthetic_proportions": {
+                "Male": 0.504,
+                "Female": 0.496
+            },
+            "jensen_shannon_distance": 0.0021214502871298433,
+            "total_variation_distance": 0.0030000000000000027
+        },
+        "diagnosis": {
+            "original_proportions": {
+                "Diabetes": 0.663,
+                "Healthy": 0.337
+            },
+            "synthetic_proportions": {
+                "Diabetes": 0.579,
+                "Healthy": 0.421
+            },
+            "jensen_shannon_distance": 0.061264493400173335,
+            "total_variation_distance": 0.08400000000000002
+        }
+    },
+    "correlation_preservation": {
+        "original_correlation": {
+            "age": {
+                "age": 1.0,
+                "bmi": 0.020500042525912626,
+                "glucose": -0.01207444380104097,
+                "blood_pressure": -0.02344310467272301,
+                "cholesterol": -0.0033008334355093534
+            },
+            "bmi": {
+                "age": 0.020500042525912626,
+                "bmi": 1.0,
+                "glucose": -0.016702867048791682,
+                "blood_pressure": -0.019483243869681605,
+                "cholesterol": 0.0046385904324468845
+            },
+            "glucose": {
+                "age": -0.01207444380104097,
+                "bmi": -0.016702867048791682,
+                "glucose": 1.0,
+                "blood_pressure": 0.04187487960256985,
+                "cholesterol": 0.029787291404858657
+            },
+            "blood_pressure": {
+                "age": -0.02344310467272301,
+                "bmi": -0.019483243869681605,
+                "glucose": 0.04187487960256985,
+                "blood_pressure": 1.0,
+                "cholesterol": 0.005124532109675057
+            },
+            "cholesterol": {
+                "age": -0.0033008334355093534,
+                "bmi": 0.0046385904324468845,
+                "glucose": 0.029787291404858657,
+                "blood_pressure": 0.005124532109675057,
+                "cholesterol": 1.0
+            }
+        },
+        "synthetic_correlation": {
+            "age": {
+                "age": 1.0,
+                "bmi": 0.9665799920557,
+                "glucose": 0.9401486796538475,
+                "blood_pressure": 0.962906642510976,
+                "cholesterol": 0.9562654629080469
+            },
+            "bmi": {
+                "age": 0.9665799920557,
+                "bmi": 1.0,
+                "glucose": 0.9444424154687179,
+                "blood_pressure": 0.9643870579466642,
+                "cholesterol": 0.9651056763955906
+            },
+            "glucose": {
+                "age": 0.9401486796538475,
+                "bmi": 0.9444424154687179,
+                "glucose": 1.0,
+                "blood_pressure": 0.9761723651823865,
+                "cholesterol": 0.9682245442868251
+            },
+            "blood_pressure": {
+                "age": 0.962906642510976,
+                "bmi": 0.9643870579466642,
+                "glucose": 0.9761723651823865,
+                "blood_pressure": 1.0,
+                "cholesterol": 0.9823306245472512
+            },
+            "cholesterol": {
+                "age": 0.9562654629080469,
+                "bmi": 0.9651056763955906,
+                "glucose": 0.9682245442868251,
+                "blood_pressure": 0.9823306245472512,
+                "cholesterol": 1.0
+            }
+        },
+        "absolute_difference": {
+            "age": {
+                "age": 0.0,
+                "bmi": 0.9460799495297874,
+                "glucose": 0.9522231234548885,
+                "blood_pressure": 0.986349747183699,
+                "cholesterol": 0.9595662963435563
+            },
+            "bmi": {
+                "age": 0.9460799495297874,
+                "bmi": 0.0,
+                "glucose": 0.9611452825175095,
+                "blood_pressure": 0.9838703018163458,
+                "cholesterol": 0.9604670859631438
+            },
+            "glucose": {
+                "age": 0.9522231234548885,
+                "bmi": 0.9611452825175095,
+                "glucose": 0.0,
+                "blood_pressure": 0.9342974855798166,
+                "cholesterol": 0.9384372528819664
+            },
+            "blood_pressure": {
+                "age": 0.986349747183699,
+                "bmi": 0.9838703018163458,
+                "glucose": 0.9342974855798166,
+                "blood_pressure": 0.0,
+                "cholesterol": 0.9772060924375762
+            },
+            "cholesterol": {
+                "age": 0.9595662963435563,
+                "bmi": 0.9604670859631438,
+                "glucose": 0.9384372528819664,
+                "blood_pressure": 0.9772060924375762,
+                "cholesterol": 0.0
+            }
+        },
+        "mean_absolute_correlation_difference": 0.959964261770829
+    },
+    "fairness": {
+        "gender_representation": {
+            "original": {
+                "Male": 0.507,
+                "Female": 0.493
+            },
+            "synthetic": {
+                "Male": 0.504,
+                "Female": 0.496
+            },
+            "absolute_difference": {
+                "Male": 0.0030000000000000027,
+                "Female": 0.0030000000000000027
+            }
+        },
+        "diagnosis_rate_by_gender": {
+            "original": {
+                "Male": 0.6785009861932939,
+                "Female": 0.6470588235294118
+            },
+            "synthetic": {
+                "Male": 0.875,
+                "Female": 0.2782258064516129
+            },
+            "absolute_difference": {
+                "Male": 0.1964990138067061,
+                "Female": 0.3688330170777989
+            }
+        },
+        "demographic_parity_difference": {
+            "original": 0.03144216266388211,
+            "synthetic": 0.5967741935483871,
+            "absolute_difference": 0.565332030884505
+        }
+    }
+}
